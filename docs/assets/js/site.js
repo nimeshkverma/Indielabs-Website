@@ -106,6 +106,23 @@
     });
   }
 
+  // The video stays a plain link until clicked, so nothing is loaded from
+  // YouTube before the visitor asks for it.
+  document.querySelectorAll('a.video[data-video]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video + '?autoplay=1&rel=0';
+      frame.title = link.dataset.title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      link.replaceWith(frame);
+      frame.focus();
+    });
+  });
+
   // A figure draws when 20% of it is in view, and resets once it is fully
   // off-screen, so it redraws each time it comes back.
   if (!('IntersectionObserver' in window)) return;

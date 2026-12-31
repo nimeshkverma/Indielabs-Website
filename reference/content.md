@@ -314,6 +314,61 @@ It organises your records. It doesn't interpret results or give medical advice.
 
 ---
 
+## Snoodle page (/snoodle/)
+
+**Heading (H1):** Snoodle
+Coming soon to Google Play
+Snoodle: Focus & Bedtime Pet · Android app
+It's late, and the phone is still in your hand. Tuck Snoodle in, lay the phone down, and let the day end there. Studying or working? Pick 15, 25 or 50 minutes, and Snoodle rests beside you while you focus.
+Snoodle is a small, fluffy virtual pet who lives on your phone. When your phone rests, Snoodle sleeps. When you come back, it's happy to see you.
+Tell me when it's out
+Play video
+Plays from YouTube. Nothing loads from YouTube until you press play.
+
+### At night
+- Choose your bedtime, and Snoodle gets sleepy a little before it.
+- Hold the button to tuck it in, then lay your phone down.
+- After a good night, Snoodle has dreamt the next page of a story for you.
+
+### While you study or work
+- A simple focus timer: 15, 25 or 50 minutes with the phone down.
+- A finished rest can earn a snack, and you feed Snoodle by hand.
+
+### Play and care
+- Hatch your egg and give your Snoodle a name.
+- Stroke it, tickle it, brush it, or throw it a ball of yarn. Toys are always free.
+- Find small presents and place them on your hill, under a sky that follows the time of day.
+- Send a friend an egg with your own line inside. It hatches when they tap it.
+
+### Small things that help your day
+- Up to three aims for today.
+- Gentle reminders in your own words.
+- A one-line journal, with a mood if you want to add one.
+- Your phone time in plain hours, for today and the week.
+- A home screen widget to start a rest with one tap.
+
+### Kind by design
+Every day you rest together counts, and nothing takes one away. A short night is only a short night. Snoodle never scolds you. There are no ads and nothing to buy.
+
+### How Snoodle knows your phone rested
+If you allow it, Snoodle uses Android's usage access to see when your phone was in use. It looks only when you open the app, and it keeps the minutes, never which apps you used. Prefer not to? Snoodle simply asks you in the morning how the night went.
+
+### Your data
+You don't need an account. What you write in the journal isn't sent to us, and it goes into your own Android backup only if you switch that on. Outside Europe, Snoodle may ask once if it can send us how your nights and rests went, roughly how long the phone was used after bedtime, how you use the app, and crash reports, so we can make it better. Say no, and Snoodle sends us nothing. In Europe we don't ask, and nothing is sent.
+Snoodle is for adults, 18 and over. The app is in English.
+Snoodle is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Talk to a healthcare professional about sleep or health problems.
+Snoodle privacy policy · Snoodle terms of use · Consumer health data notice
+
+### Want to hear when a product is ready?
+Email us with the product name and we'll let you know when early access opens.
+Tell me when it's out
+
+**Card (Home and Products):** Snoodle is a small, fluffy virtual pet who lives on your phone. When your phone rests, Snoodle sleeps.
+
+The legal pages in docs/snoodle/ come from the Snoodle-Android repository (docs/legal).
+
+---
+
 ## Page 4: About
 
 ### 1. Why we exist
@@ -521,6 +576,7 @@ This website has no forms, accounts or login, and it doesn't ask you for persona
 - **Hosting.** The site is hosted on GitHub Pages. GitHub may log visitors' IP addresses for security purposes. GitHub's Privacy Statement explains how GitHub handles this information.
 - **Analytics.** We don't use analytics.
 - **Cookies.** This website doesn't set cookies.
+- **Video.** Our Snoodle page can play a video from YouTube. Nothing is loaded from YouTube until you press play. When you do, YouTube, which Google runs, receives your IP address and may store data on your device.
 
 ### 3. Email correspondence
 When you email us, we receive your email address, your name if you include it, and the contents of your message. We use this information only to reply to you and to discuss any work or product you've asked about. We keep correspondence for one year, or for longer if a contract or the law requires it.
@@ -590,6 +646,6 @@ The Indie Labs\
 MG Road, Near Sikanderpur Metro Station\
 Gurugram, Haryana 122001, India
 
-**Legal:** Privacy Policy · Terms of Use
+**Legal:** Privacy Policy · Terms of Use · Consumer health data notice
 
 **Copyright:** © 2026 The Indie Labs. All rights reserved.

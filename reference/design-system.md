@@ -178,6 +178,7 @@ The signature component. An inline SVG drawn with three stroke roles, an optiona
 | Scatter with a vector | Product: direction from evidence | Practice items |
 | Bell curve with a shaded band | AI: uncertainty understood upfront | Practice items |
 | Box, scatter, fitted line, extended line | The engagement lifecycle, one stage per step | Lifecycle steps |
+| Day arc above a horizon and night arc below, meeting at one point | Snoodle: the moment the phone goes down | Product card |
 | Threshold line with points below highlighted | Treasurywise | Product card |
 | Two overlapping circles | Ourdays | Product card |
 | Nested subdivided rectangle | Carefolio | Product card |
@@ -252,7 +253,7 @@ Shows a product's real status. Every product card must have one.
 
 - `--text-sm`, weight semibold, sentence case, `--radius-full`, padding `--space-1` × `--space-3`.
 - Static text, not a link or button. The label itself states the status, so colour is never the only signal.
-- Only these two labels exist. No "Live", "New" or "Coming soon" until a product actually launches and this document is updated.
+- Snoodle also uses "Coming soon to Google Play" (early-access colours) until its listing is live. No other labels, and no "Live" or "New", until this document is updated.
 - Sits on the same line as the product name; wraps beneath it if space runs out.
 
 ---
@@ -362,6 +363,10 @@ Used for the Privacy Policy and Terms of Use.
 - Ends with the page's CTA as a text link, not a band, to keep the page plain.
 
 ---
+
+## 19. Product pages
+
+A product with its own page (`/snoodle/`) may show its own pictures and screenshots, in the site's frame: site header, footer, fonts and colours. Pictures are self-hosted WebP with alt text. A video is a self-hosted cover and a play button; YouTube loads only after a click. Home shows compact product cards two across.
 
 ## Implementation notes
 

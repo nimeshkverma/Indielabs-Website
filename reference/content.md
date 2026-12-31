@@ -354,7 +354,7 @@ Every day you rest together counts, and nothing takes one away. A short night is
 If you allow it, Snoodle uses Android's usage access to see when your phone was in use. It looks only when you open the app, and it keeps the minutes, never which apps you used. Prefer not to? Snoodle simply asks you in the morning how the night went.
 
 ### Your data
-You don't need an account. What you write in the journal isn't sent to us, and it goes into your own Android backup only if you switch that on. Outside Europe, Snoodle may ask once if it can send us how your nights and rests went, roughly how long the phone was used after bedtime, how you use the app, and crash reports, so we can make it better. Say no, and Snoodle sends us nothing. In Europe we don't ask, and nothing is sent.
+You don't need an account. The app has no internet access, so it sends us nothing. What you write in the journal goes into your own Android backup only if you switch that on. If you email us, we receive what you send.
 Snoodle is for adults, 18 and over. The app is in English.
 Snoodle is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Talk to a healthcare professional about sleep or health problems.
 Snoodle privacy policy · Snoodle terms of use · Consumer health data notice
@@ -648,4 +648,4 @@ Gurugram, Haryana 122001, India
 
 **Legal:** Privacy Policy · Terms of Use · Consumer health data notice
 
-**Copyright:** © 2026 The Indie Labs. All rights reserved.
+**Copyright:** © 2027 The Indie Labs. All rights reserved.

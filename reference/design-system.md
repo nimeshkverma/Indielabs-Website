@@ -339,7 +339,7 @@ The registered address must appear exactly as below, on four lines, on Contact &
 
 ## 17. Footer
 
-**Anatomy:** tagline · footer navigation · "Email" with contact@indielabs.ai · "Registered address" with the address block · base row with © 2026 The Indie Labs. All rights reserved., Privacy Policy and Terms of Use.
+**Anatomy:** tagline · footer navigation · "Email" with contact@indielabs.ai · "Registered address" with the address block · base row with © 2027 The Indie Labs. All rights reserved., Privacy Policy and Terms of Use.
 
 - Top border 1px `--color-rule`. Column headings in `--font-serif` italic, `--color-text-muted`.
 - Tagline: `--text-xl`, weight bold, `--tracking-snug`.
